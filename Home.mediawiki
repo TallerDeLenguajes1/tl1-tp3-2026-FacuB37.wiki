@@ -4,7 +4,7 @@
 
 	Una wiki se usa para documentación más completa para los detalles del proyecto: preguntas y respuestas, una lista de errores/problemas/errores comunes conocidos, configuración, etc.
 
-6)Repuestas:
+6) Respuestas:
 
 	Una memoria estática se reserva en tiempo de compilación y una memoria dinámica se asigna durante el tiempo de ejecución.
 
